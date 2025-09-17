@@ -1,0 +1,20 @@
+.top-section::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.top-img {
+    float: left;
+    width: 30%;
+}
+
+.top-text {
+    float: left;
+    width: 70%;
+}
+
+.middle-img, .bottom-text {
+    width: 100%;
+    height: 50%;
+}

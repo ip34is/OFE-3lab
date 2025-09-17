@@ -1,0 +1,16 @@
+.top-section {
+    display: flex;
+}
+
+.top-img {
+    width: 30%;
+}
+
+.top-text {
+    width: 70%;
+}
+
+.middle-img, .bottom-text {
+    height: 50%;
+    width: 100%;
+}
